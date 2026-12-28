@@ -4,7 +4,7 @@ excerpt: वाराणसी के डॉ. मोहम्मद तौफी
 category: uttar-pradesh
 author: ''
 date: 2026-12-28T10:34:00Z
-cover: IMG-20261228-WA0550.webp
+cover: IMG-20261228-WA0552.webp
 cover_alt: ''
 cover_caption: ''
 photos: []
